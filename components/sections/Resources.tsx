@@ -9,9 +9,9 @@ import videoPlayerImage from "@/public/images/resources/video-player.svg"
 
 const resources = [
   {
-    title: "AI prompt library",
+    title: "Budget & investment templates",
     description:
-      "A curated collection of battle-tested prompts for code generation, debugging, refactoring, and more.",
+      "Ready-to-use spreadsheets for budgeting, tracking net worth, and managing your investment portfolio.",
     image: function FigmaImage() {
       return (
         <div className="absolute inset-0 flex items-center justify-center bg-[radial-gradient(#2C313D_35%,#000)]">
@@ -21,9 +21,9 @@ const resources = [
     },
   },
   {
-    title: "Weekly code reviews",
+    title: "Weekly habit trackers",
     description:
-      "Weekly videos where we analyze real PRs and show how AI can improve code quality and catch bugs.",
+      "Weekly videos where we break down the habits that drive wealth and health, and show you how to build them.",
     image: function VideoPlayerImage() {
       return (
         <div className="absolute inset-0 flex items-center justify-center">
@@ -44,9 +44,9 @@ const resources = [
     },
   },
   {
-    title: "Community of AI-driven developers",
+    title: "Community of wealth builders",
     description:
-      "A private Discord server where you can share prompts, get feedback, and learn from fellow developers.",
+      "A private Discord server where you can get accountability, share wins, and learn from others on the same journey.",
     image: function DiscordImage() {
       return (
         <div className="absolute inset-0 flex items-center justify-center bg-[#6366F1]">
@@ -69,13 +69,13 @@ export function Resources() {
           Resources
         </SectionHeading>
         <p className="font-display mt-8 text-4xl font-bold tracking-tight text-foreground">
-          Tools and resources you can use to get started even faster and
-          progress even further.
+          Tools and resources you can use to get started faster and accelerate
+          your progress.
         </p>
         <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-          Prompt libraries, live code reviews, and a community of fellow
-          AI-driven developers where you can share techniques, get feedback,
-          and accelerate your learning.
+          Budget templates, weekly habit trackers, and a community of fellow
+          wealth-builders where you can ask questions, get accountability, and
+          accelerate your progress.
         </p>
       </Container>
       <Container size="lg" className="mt-16">

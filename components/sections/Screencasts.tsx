@@ -5,30 +5,30 @@ import { SectionHeading } from "@/components/SectionHeading"
 
 const videos = [
   {
-    title: "Setting up your AI coding environment",
+    title: "Building your first income stream",
     description:
-      "Get familiar with Copilot, Claude, ChatGPT, and the tools you need to start coding with AI.",
+      "Learn how to identify and launch your first side income stream in under a week.",
     image: "/images/screencasts/setup.svg",
     runtime: { minutes: 16, seconds: 54 },
   },
   {
-    title: "Prompt engineering for code",
+    title: "Creating a meal prep system",
     description:
-      "Learn how to craft prompts that produce production-ready code on the first try every time.",
+      "Design a weekly meal prep routine that saves time and keeps your nutrition on track.",
     image: "/images/screencasts/grids.svg",
     runtime: { minutes: 9, seconds: 12 },
   },
   {
-    title: "Refactoring a real codebase with AI",
+    title: "Setting up automated investments",
     description:
-      "Watch a complete refactor of a legacy Node.js API using AI-assisted techniques step by step.",
+      "Automate your investing so your money grows while you sleep with zero effort.",
     image: "/images/screencasts/strokes.svg",
     runtime: { minutes: 23, seconds: 25 },
   },
   {
-    title: "Building an AI-powered feature",
+    title: "Morning routine for peak performance",
     description:
-      "Build a real feature from scratch using AI for tests, implementation, and documentation.",
+      "Design a morning routine that primes you mentally and physically for a productive day.",
     image: "/images/screencasts/duotone.svg",
     runtime: { minutes: 28, seconds: 44 },
   },
@@ -62,12 +62,13 @@ export function Screencasts() {
           Screencasts
         </SectionHeading>
         <p className="font-display mt-8 text-4xl font-bold tracking-tight text-foreground">
-          Over an hour of high quality, step-by-step video content to sharpen
-          your AI-assisted development workflow.
+          Over an hour of high quality, step-by-step video content to accelerate
+          your wealth and health journey.
         </p>
         <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-          Watch real coding sessions that will teach you everything you need to
-          know to go from AI-curious to AI-proficient in just over an hour.
+           Watch practical walkthroughs that take you from theory to real-world
+           action, so you can start seeing results in your bank account and your
+           body in just over an hour.
         </p>
       </Container>
       <Container size="lg" className="mt-16">

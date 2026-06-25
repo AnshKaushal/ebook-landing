@@ -46,17 +46,17 @@ export function Author() {
               Author
             </SectionHeading>
             <p className="font-display mt-8 text-5xl font-extrabold tracking-tight text-foreground sm:text-6xl">
-              <span className="block text-blue-600">Ansh Kaushal –</span> Hey
-              there, I’m the author behind ‘The AI-Driven Developer’.
+              <span className="block text-blue-600">Dr. IcyDragon231X –</span>{" "}
+              Hey there, I'm the author behind 'The Wealth & Wellness Code'.
             </p>
             <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-              I’ve been a professional software engineer for over a decade and
-              have spent the last four years deeply focused on AI-assisted
-              development. I’m an accomplished conference speaker, and have been
-              teaching workshops on AI tooling for engineering teams every month
-              for the last three years. I’ve worked with developers of all skill
-              levels and honed my way of teaching to really click for anyone who
-              wants to supercharge their workflow with AI.
+              I've been studying wealth creation and human performance for over
+              a decade and have advised everyone from Fortune 500 executives to
+              first-time investors. I hold a doctorate in behavioral economics
+              and have spent years distilling complex financial and health
+              science into simple, actionable systems. I've worked with people
+              of all backgrounds and honed my approach to click for anyone who
+              wants to take control of their financial future and their health.
             </p>
             <p className="mt-8">
               <Link

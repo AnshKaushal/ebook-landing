@@ -12,31 +12,31 @@ export function Introduction() {
     >
       <Container className="text-lg tracking-tight text-foreground/85">
         <p className="font-display text-4xl font-bold tracking-tight text-foreground">
-          “The AI-Driven Developer” is a book and video course that teaches you
-          a systematic approach to using AI in programming; no fluff, just
-          results.
+          “The Wealth & Wellness Code” is a book and video course that
+          teaches you a proven system for building wealth and optimizing your
+          health that anyone can follow.
         </p>
         <p className="mt-4">
-          Before I started using AI tools properly, I thought the best way was
-          to copy-paste error messages or ask for entire functions. I was barely
-          scratching the surface.
+          Before I cracked the code on wealth and wellness, I thought financial
+          freedom and peak health required some sort of lucky genetics, a high
+          income, or hours and hours of grueling effort every single day.
         </p>
         <p className="mt-4">
-          But it turns out this isn’t how great AI-assisted developers work at
-          all.
+          But it turns out this isn't how truly wealthy and healthy people
+          operate at all.
         </p>
         <p className="mt-4">
-          In “The AI-Driven Developer”, you’ll learn the systems experts use to
-          get high-quality code from AI models consistently; without
-          hallucinations or wasted time.
+          In “The Wealth & Wellness Code”, you'll learn the systems experts
+          use to grow their net worth and optimize their vitality, without
+          relying on willpower alone.
         </p>
         <ul role="list" className="mt-8 space-y-3">
           {[
-            "Crafting precise prompts that produce production-ready code",
-            "Using AI for code review, refactoring, and debugging",
-            "Building AI-assisted testing strategies that actually work",
-            "Identifying when to trust AI output and when to override it",
-            "Integrating AI tools into your existing development workflow",
+            "How to build multiple income streams that work on autopilot",
+            "The 80/20 nutrition framework for lifelong vitality",
+            "Investment strategies that grow wealth without constant monitoring",
+            "Stress-management protocols used by top performers",
+            "How to design daily habits that compound into massive results",
           ].map((feature) => (
             <li key={feature} className="flex">
               <CheckIcon className="h-8 w-8 flex-none fill-cyan-500" />
@@ -45,8 +45,8 @@ export function Introduction() {
           ))}
         </ul>
         <p className="mt-8">
-          By the end of the book, you’ll have all the confidence you need to
-          ship better code faster, using AI as your force multiplier.
+          By the end of the book, you'll have all the tools you need to take
+          control of your financial future and transform your health for good.
         </p>
         <p className="mt-10">
           <Link

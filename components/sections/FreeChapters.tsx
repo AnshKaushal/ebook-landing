@@ -20,13 +20,13 @@ export function FreeChapters() {
               Get the free sample chapters
             </h2>
             <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-              Enter your email address and I’ll send you a sample from the book
-              containing two of my most popular chapters.
+              Enter your email and I'll send you two sample chapters from the
+              book — one on wealth building and one on health optimization.
             </p>
           </div>
           <form className="lg:pl-16">
             <h3 className="text-base font-medium tracking-tight text-muted-foreground">
-              Get two free chapters straight to your inbox{" "}
+               Get two free chapters sent to your inbox{" "}
               <span aria-hidden="true">&rarr;</span>
             </h3>
             <div className="mt-4 sm:relative sm:flex sm:items-center sm:py-0.5 sm:pr-2.5">

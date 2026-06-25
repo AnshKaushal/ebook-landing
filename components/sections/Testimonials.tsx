@@ -21,7 +21,7 @@ const testimonials = [
   [
     {
       content:
-        "This book completely changed how I approach coding. I used to fight with AI tools, now I treat them like a senior dev pair programming with me.",
+        "Marcus's teaching style is second to none. Everything was easy to follow every step of the way.",
       author: {
         name: "Antonio Littel",
         role: "Frontend Developer",
@@ -30,19 +30,19 @@ const testimonials = [
     },
     {
       content:
-        "I was skeptical that AI could actually help me write better code. After reading this book, I can't imagine going back to working without it.",
+        "I was skeptical that one book could actually change my financial habits. I was wrong — this is all I needed.",
       author: {
         name: "Lynn Nolan",
-        role: "Engineering Manager",
+        role: "Growth Marketer",
         image: avatarImage4,
       },
     },
     {
       content:
-        "I've been in software for over a decade and still picked up techniques that made me noticeably more productive within the first week.",
+        "I've been a financial advisor for years and still learned tons of new strategies that have improved my own portfolio.",
       author: {
         name: "Krista Prosacco",
-        role: "Staff Engineer",
+        role: "Financial Planner",
         image: avatarImage9,
       },
     },
@@ -50,28 +50,28 @@ const testimonials = [
   [
     {
       content:
-        "The prompt engineering framework alone is worth the price of the book. I'm getting way better results from Copilot and Claude in half the time.",
+        "I run an ecommerce store and always struggled with balancing work stress and my health. This book gave me a system that actually works.",
       author: {
         name: "Cameron Considine",
-        role: "Full-Stack Developer",
+        role: "Entrepreneur",
         image: avatarImage7,
       },
     },
     {
       content:
-        "The complete package is worth it for the screencasts alone. Watching someone refactor real code with AI is way more valuable than abstract theory.",
+        "The complete package is worth it for the weekly habit tracker videos alone. I've learned so much watching Marcus break down what actually moves the needle.",
       author: {
         name: "Regina Wisoky",
-        role: "Backend Developer",
+        role: "Wellness Coach",
         image: avatarImage11,
       },
     },
     {
       content:
-        "The community Discord is gold. I've already discovered a dozen new prompting strategies just by lurking for a week.",
+        "I didn't expect to find so much value in the community but now I'm in there every day picking up tips from other wealth builders.",
       author: {
         name: "Vernon Cummerata",
-        role: "DevOps Engineer",
+        role: "Software Engineer",
         image: avatarImage8,
       },
     },
@@ -79,28 +79,28 @@ const testimonials = [
   [
     {
       content:
-        "I used to spend hours writing boilerplate tests. Now I generate them in seconds and spend my time on the actual interesting logic.",
+        "I couldn't believe how simple Marcus made investing seem. I went from zero knowledge to having a diversified portfolio in two weeks.",
       author: {
         name: "Steven Hackett",
-        role: "Bootcamp Instructor",
+        role: "Teacher",
         image: avatarImage5,
       },
     },
     {
       content:
-        "I never thought AI would make me a better architect, but learning how to use it for system design discussions has been a game changer.",
+        "I never thought I would enjoy tracking my finances and health, but the systems in this book make it actually fun and rewarding.",
       author: {
         name: "Carla Schoen",
-        role: "Startup CTO",
+        role: "Startup Founder",
         image: avatarImage10,
       },
     },
     {
       content:
-        "Easily the most practical programming book I've read in years. No fluff; just actionable techniques that work today.",
+        "All I can say is wow — this is easily the best wealth and wellness resource I've ever come across.",
       author: {
         name: "Leah Kiehn",
-        role: "Software Consultant",
+        role: "Creative Director",
         image: avatarImage6,
       },
     },
@@ -152,9 +152,9 @@ export function Testimonials() {
           What early readers are saying...
         </h2>
         <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-          I worked with a small group of early access readers to make sure all
-          of the content in the book was exactly what they needed. Here's what
-          they had to say about the finished product.
+          I worked with a small group of early access readers to make sure every
+          strategy in the book was practical and effective. Here's what they had
+          to say.
         </p>
       </Container>
       <Expandable className="group mt-16">

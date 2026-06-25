@@ -22,13 +22,13 @@ export default function page() {
         id="testimonial-from-tommy-stroman"
         author={{
           name: "Tommy Stroman",
-          role: "Front-end developer",
+          role: "Software Developer",
           image: "/images/avatars/avatar-1.png",
         }}
       >
         <p>
-          “I didn’t know how to properly use AI tools in my workflow until I
-          read this book. Now I ship features twice as fast. Great resource!”
+          “I didn't know a thing about investing or nutrition until I read this
+          book. Now I have a clear plan for both. Great resource!”
         </p>
       </Testimonial>
       <Screencasts />
@@ -36,14 +36,14 @@ export default function page() {
         id="testimonial-from-gerardo-stark"
         author={{
           name: "Gerardo Stark",
-          role: "Senior Developer Advocate",
+          role: "Small Business Owner",
           image: "/images/avatars/avatar-2.png",
         }}
       >
         <p>
-          “I tried using AI for coding in the past but quickly got frustrated
-          with bad outputs. Now I know exactly how to prompt for quality
-          results.”
+          “I've tried to get my finances in order and get healthier in the past
+          but quickly got overwhelmed and gave up. Now I have systems that run
+          on autopilot.”
         </p>
       </Testimonial>
       <Resources />

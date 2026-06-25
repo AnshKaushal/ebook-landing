@@ -12,15 +12,15 @@ function Testimonial() {
       </div>
       <blockquote className="mt-2">
         <p className="font-display text-xl font-medium text-foreground">
-          “This framework for using AI in my daily workflow completely
-          transformed how I ship code.”
+          “This book completely changed how I think about money and health.
+          I wish I had read it years ago.”
         </p>
       </blockquote>
       <figcaption className="mt-2 text-sm text-primary">
-        <strong className="font-semibold text-primary before:content-['-_']">
-          Sarah Chen
+        <strong className="font-semibold text-primary before:content-['—_']">
+          Sarah Mitchell
         </strong>
-        , Senior Engineer at Vercel
+        , Financial Coach
       </figcaption>
     </figure>
   )
@@ -56,11 +56,11 @@ export function Hero() {
         <div className="bg-transparent pt-16 lg:col-span-7 lg:pt-0 lg:pl-16 xl:pl-20">
           <div className="mx-auto px-4 sm:px-6 md:max-w-2xl md:px-4 lg:px-0">
             <h1 className="font-display text-5xl font-extrabold text-foreground sm:text-6xl">
-              Master AI-assisted programming.
+              Master your money, transform your health.
             </h1>
             <p className="mt-4 text-3xl text-muted-foreground">
-              A practical guide to leveraging AI tools like ChatGPT, Copilot,
-              and Claude to write better code, faster.
+              A step-by-step system to build lasting wealth and optimize your
+              health without sacrificing one for the other.
             </p>
             <div className="mt-8 flex gap-4">
               <Button asChild>

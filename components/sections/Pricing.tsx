@@ -120,35 +120,35 @@ export function Pricing() {
           Pick your package
         </p>
         <p className="mt-4 max-w-xl text-lg tracking-tight text-muted-foreground">
-          “The AI-Driven Developer” is available in two different packages
-          so you can pick the one that’s right for you.
+          “The Wealth & Wellness Code” is available in two different packages so
+          you can pick the one that's right for you.
         </p>
       </Container>
       <div className="mx-auto mt-16 max-w-5xl lg:px-6">
         <div className="grid bg-secondary sm:px-6 sm:pb-16 md:grid-cols-2 md:rounded-[6rem] md:px-8 md:pt-16 lg:p-20">
           <Plan
             name="Essential"
-            description="The perfect starting point if you’re on a budget."
-            price="29"
+            description="Everything you need to start building wealth and health."
+            price="15"
             href="#"
             features={[
               "The 240-page ebook",
-              "AI prompt library",
+              "Budget & investment templates",
               "Community access",
             ]}
           />
           <Plan
             featured
             name="Complete"
-            description="Everything you need to master AI-assisted development."
-            price="49"
+            description="The all-in-one wealth and wellness resource."
+            price="229"
             href="#"
             features={[
               "The 240-page ebook",
-              "AI prompt library",
+              "Budget & investment templates",
               "Over an hour of screencasts",
-              "Weekly code review videos",
-              "Community access",
+              "Weekly habit trackers",
+              "Private community access",
             ]}
           />
         </div>

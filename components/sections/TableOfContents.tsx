@@ -7,28 +7,29 @@ import {
 import { SectionHeading } from "@/components/SectionHeading"
 
 const tableOfContents = {
-  "Getting started": {
-    "The AI landscape for developers": 1,
-    "Setting up your AI toolchain": 15,
-    "Prompt engineering fundamentals": 20,
+  "The Foundation": {
+    "Why money and health are inseparable": 1,
+    "The wealth-wellness feedback loop": 12,
+    "Setting your financial baseline": 18,
   },
-  Fundamentals: {
-    "Context is king": 21,
-    "Chunking complex problems": 22,
-    "Iterative prompt refinement": 26,
-    "Working with legacy code": 31,
-    "AI pair programming patterns": 45,
+  "Wealth Building": {
+    "The 7 streams of income": 23,
+    "Investing for beginners": 34,
+    "Real estate vs stocks vs alternatives": 41,
+    "Tax optimization strategies": 50,
+    "Building passive income systems": 58,
   },
-  "Testing & debugging": {
-    "AI-assisted test generation": 50,
-    "Debugging with AI": 57,
-    "Refactoring at scale": 66,
-    "Security review automation": 78,
+  "Health Optimization": {
+    "Nutrition fundamentals that stick": 64,
+    "Exercise minimalism — maximum results": 72,
+    "Sleep optimization protocols": 79,
+    "Stress management for high performers": 86,
   },
-  "Production workflows": {
-    "CI/CD with AI code review": 82,
-    "Documentation generation": 88,
-    "Building internal AI tools": 95,
+  "The Integration": {
+    "Creating your personal wealth plan": 92,
+    "Designing your health routine": 98,
+    "Quarterly reviews and habit tracking": 104,
+    "Sustaining long-term success": 110,
   },
 }
 
@@ -48,9 +49,10 @@ export function TableOfContents() {
           need to know is inside.
         </p>
         <p className="mt-4 text-lg tracking-tight text-muted-foreground">
-          “The AI-Driven Developer” is comprised of 240 tightly edited,
-          highly visual pages designed to teach you everything you need to know
-          about AI-assisted development with no unnecessary filler.
+          “The Wealth & Wellness Code” is comprised of 240 tightly edited,
+          highly actionable pages designed to teach you everything you need to
+          know about building wealth and optimizing health with no unnecessary
+          filler.
         </p>
         <Expandable>
           <ol role="list" className="mt-16 space-y-10 sm:space-y-16">
